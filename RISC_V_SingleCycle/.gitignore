@@ -1,0 +1,8 @@
+# Carpetas de Quartus / ModelSim / Questa
+db/
+incremental_db/
+output_files/
+simulation/
+*.bak
+*.rpt
+*.qws
