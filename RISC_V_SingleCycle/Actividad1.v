@@ -87,9 +87,9 @@ module Actividad1(
 register_file my_register_file (
         .clk(clk),
         .WE3(RegWrite),
-        .A1(Instr[19:15]),  // Conexión directa de 5 bits
-        .A2(Instr[24:20]),  // Conexión directa de 5 bits
-        .A3(Instr[11:7]),   // Conexión directa de 5 bits
+        .A1(Instr[19:15]), 
+        .A2(Instr[24:20]), 
+        .A3(Instr[11:7]),  
         .WD3(Result),
         .RD1(RD1),
         .RD2(RD2)
