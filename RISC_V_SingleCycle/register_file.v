@@ -13,7 +13,7 @@ module register_file(
     reg [31:0] registers [31:0]; 
 
     
-   
+   //no se puede editar el registro 0
     assign RD1 = (A1 == 5'b0) ? 32'h00000000 : registers[A1];
     assign RD2 = (A2 == 5'b0) ? 32'h00000000 : registers[A2];
 
